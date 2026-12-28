@@ -35,10 +35,10 @@ Here are some ideas to get you started:
     <img src="https://skillicons.dev/icons?i=python" />
 </p>
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql,sql" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite" />
 </p>
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,obsidian" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,azure" />
 </p>
 
 
