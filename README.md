@@ -35,7 +35,7 @@ Here are some ideas to get you started:
     <img src="https://skillicons.dev/icons?i=python" />
 </p>
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql,oraclesql" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql,oracle" />
 </p>
 <p align="center">
     <img src="https://skillicons.dev/icons?i=git,github,docker,obsidian" />
