@@ -32,19 +32,13 @@ Here are some ideas to get you started:
 
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <p align="center">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=java"/>
+    <img src="https://skillicons.dev/icons?i=python" />
 </p>
 <p align="center">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=spring,springsecurity"/>
-</p>
-<p align="center">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgresql,oraclesql" />
 </p>
 <p align="center">
     <img src="https://skillicons.dev/icons?i=git,github,docker,obsidian" />
-</p>
-<p align="center">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,html" />
 </p>
 
 
